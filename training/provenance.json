@@ -1,0 +1,42 @@
+{
+  "base": {
+    "repo": "Lucasgitguy-co/RE-USE-Lite",
+    "revision": "b7fb9b03ba3650ff02ff6ade24a787b979510623",
+    "sha256": "e279cf3dee8a833e69f6aabdbba66f251d9b4edeff641abe90c9e66f3fddc50b"
+  },
+  "original_training_code": {
+    "repo": "Gitguy268/re-use-lite",
+    "revision": "4214d68955dfa4019db9db4b55bc3f1ddad1cadd"
+  },
+  "inworld_teacher": {
+    "repo": "inworld/voice-isolator",
+    "mode": "offline",
+    "filename": "denoiser.safetensors",
+    "revision": "9b0285b3fe8403aa8e2f1dbb2165a80a4294c970",
+    "sha256": "647335a6aeb4dc706b895532c209d51e0e84a4849d17b339f00d4392a050ae53",
+    "github_repo": "inworld-ai/voice-isolator",
+    "github_commit": "c73b3fab81a870410cbac50d2f05f25edc4d10aa"
+  },
+  "data": {
+    "repo": "JacobLinCool/VoiceBank-DEMAND-16k",
+    "revision": "4497db342d7312978c45690591fda86117831940",
+    "test_parquet_sha256": "08b43dbea4a15a5f3067233f5cb2de3e5c9a600a3ae5b969661740778f642c87"
+  },
+  "modal_gpu": "NVIDIA L4",
+  "teacher_label_job": "ap-0K3wIRtacNqcIad03FsAVn",
+  "training_job": "ap-0MKbbgWXrswO5zlOayUWlD",
+  "optimizer": "AdamW",
+  "steps": 1600,
+  "batch_size": 2,
+  "seed": 120126,
+  "inworld_label_count": 1024,
+  "training_rates_hz": [
+    8000,
+    16000,
+    24000,
+    48000
+  ],
+  "selection": "Minimum validation loss among checkpoints at steps 400, 800, 1200 and 1600, independently of the test split.",
+  "selected_step": 1600,
+  "weights_sha256": "de4aa3df007309c2263da8f27e1e8ce9a1f3f350ae69c0c089c9df877adefa62"
+}

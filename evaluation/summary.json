@@ -1,0 +1,218 @@
+[
+  {
+    "condition": "vbd16",
+    "metric": "pesq",
+    "n": 824,
+    "baseline": 2.82202297651652,
+    "finetune": 2.960317926788793,
+    "change": 0.1382949502722731,
+    "delta_by_speaker": {
+      "p232": 0.151496,
+      "p257": 0.126258
+    }
+  },
+  {
+    "condition": "vbd16",
+    "metric": "estoi",
+    "n": 824,
+    "baseline": 0.8653523785168925,
+    "finetune": 0.8652071482458842,
+    "change": -0.000145230271008353,
+    "delta_by_speaker": {
+      "p232": 0.000489,
+      "p257": -0.000723
+    }
+  },
+  {
+    "condition": "vbd16",
+    "metric": "sisdr",
+    "n": 824,
+    "baseline": 18.503989107368177,
+    "finetune": 18.851072092756105,
+    "change": 0.3470829853879267,
+    "delta_by_speaker": {
+      "p232": 0.237639,
+      "p257": 0.446878
+    }
+  },
+  {
+    "condition": "vbd16",
+    "metric": "ovrl",
+    "n": 824,
+    "baseline": 3.2249398655733166,
+    "finetune": 3.227696726058566,
+    "change": 0.002756860485249571,
+    "delta_by_speaker": {
+      "p232": 0.004498,
+      "p257": 0.001169
+    }
+  },
+  {
+    "condition": "vbd16",
+    "metric": "sig",
+    "n": 824,
+    "baseline": 3.5007853635289785,
+    "finetune": 3.488930917504906,
+    "change": -0.01185444602407233,
+    "delta_by_speaker": {
+      "p232": -0.009892,
+      "p257": -0.013644
+    }
+  },
+  {
+    "condition": "vbd16",
+    "metric": "bak",
+    "n": 824,
+    "baseline": 4.0506910351882155,
+    "finetune": 4.081001436976577,
+    "change": 0.03031040178836234,
+    "delta_by_speaker": {
+      "p232": 0.028564,
+      "p257": 0.031902
+    }
+  },
+  {
+    "condition": "vbd8",
+    "metric": "pesq",
+    "n": 824,
+    "baseline": 3.6685062055159543,
+    "finetune": 3.7267064569355215,
+    "change": 0.05820025141956737,
+    "delta_by_speaker": {
+      "p232": 0.062713,
+      "p257": 0.054086
+    }
+  },
+  {
+    "condition": "vbd8",
+    "metric": "estoi",
+    "n": 824,
+    "baseline": 0.861905053522023,
+    "finetune": 0.862784961177455,
+    "change": 0.0008799076554320545,
+    "delta_by_speaker": {
+      "p232": 0.001714,
+      "p257": 0.000119
+    }
+  },
+  {
+    "condition": "vbd8",
+    "metric": "sisdr",
+    "n": 824,
+    "baseline": 18.640464565049797,
+    "finetune": 18.77389068607921,
+    "change": 0.13342612102941132,
+    "delta_by_speaker": {
+      "p232": -0.114047,
+      "p257": 0.35908
+    }
+  },
+  {
+    "condition": "vbd8",
+    "metric": "ovrl",
+    "n": 824,
+    "baseline": 3.2057545510641057,
+    "finetune": 3.199925535231293,
+    "change": -0.005829015832812669,
+    "delta_by_speaker": {
+      "p232": -0.009852,
+      "p257": -0.002161
+    }
+  },
+  {
+    "condition": "vbd8",
+    "metric": "sig",
+    "n": 824,
+    "baseline": 3.4733865825148924,
+    "finetune": 3.4669799894339737,
+    "change": -0.0064065930809184424,
+    "delta_by_speaker": {
+      "p232": -0.00835,
+      "p257": -0.004635
+    }
+  },
+  {
+    "condition": "vbd8",
+    "metric": "bak",
+    "n": 824,
+    "baseline": 4.068128527499482,
+    "finetune": 4.07203780501943,
+    "change": 0.003909277519947645,
+    "delta_by_speaker": {
+      "p232": -0.002285,
+      "p257": 0.009558
+    }
+  },
+  {
+    "condition": "degraded",
+    "metric": "pesq",
+    "n": 824,
+    "baseline": 1.9939831320232557,
+    "finetune": 2.056245629793232,
+    "change": 0.062262497769976125,
+    "delta_by_speaker": {
+      "p232": 0.074539,
+      "p257": 0.051068
+    }
+  },
+  {
+    "condition": "degraded",
+    "metric": "estoi",
+    "n": 824,
+    "baseline": 0.7080964897765553,
+    "finetune": 0.7076359949696127,
+    "change": -0.00046049480694256343,
+    "delta_by_speaker": {
+      "p232": -0.000318,
+      "p257": -0.000591
+    }
+  },
+  {
+    "condition": "degraded",
+    "metric": "sisdr",
+    "n": 824,
+    "baseline": 0.6128240705612493,
+    "finetune": 0.8329458131700779,
+    "change": 0.22012174260882875,
+    "delta_by_speaker": {
+      "p232": 0.199894,
+      "p257": 0.238566
+    }
+  },
+  {
+    "condition": "degraded",
+    "metric": "ovrl",
+    "n": 824,
+    "baseline": 3.1078269844401323,
+    "finetune": 3.0951938030317176,
+    "change": -0.012633181408414665,
+    "delta_by_speaker": {
+      "p232": -0.001155,
+      "p257": -0.0231
+    }
+  },
+  {
+    "condition": "degraded",
+    "metric": "sig",
+    "n": 824,
+    "baseline": 3.3949372854144237,
+    "finetune": 3.3695598055908498,
+    "change": -0.025377479823573617,
+    "delta_by_speaker": {
+      "p232": -0.012129,
+      "p257": -0.037458
+    }
+  },
+  {
+    "condition": "degraded",
+    "metric": "bak",
+    "n": 824,
+    "baseline": 4.03060000579964,
+    "finetune": 4.05488410593949,
+    "change": 0.024284100139850433,
+    "delta_by_speaker": {
+      "p232": 0.022408,
+      "p257": 0.025995
+    }
+  }
+]
